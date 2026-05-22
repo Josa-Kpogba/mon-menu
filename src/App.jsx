@@ -6,10 +6,9 @@ const STORAGE_KEY_MENU = "menu-hebdo-menu-v2";
 const DEFAULT_LISTS = {
   petitDej: [
     "Bouillie + Paté",
-    "Alloco + Omelette",
     "Thé + Omelette",
     "Omelette + Pain",
-    "Bouillie Gbaoungba + Pain",
+    "Bouillie de maïs + Pain",
     "Pâte Recyclée",
     "Riz Couché",
   ],
@@ -27,6 +26,7 @@ const DEFAULT_LISTS = {
     "Gali Yiyan + Omelette",
     "Atassi",
     "Pâte blanche + Piment",
+    "Haricot",
   ],
   diner: [
     "Pâte noire + Sauce d'arachide + Poisson frais",
@@ -43,7 +43,7 @@ const DEFAULT_LISTS = {
     "Spaghetti + Omelette",
     "Agbéli + Sauce tomate",
     "Igname Pilée + Sauce d'arachide + Poisson frais",
-    "Guè'n + Sauce Gombo",
+    "Cossette de manioc + Sauce Gombo",
     "Pâte blanche + sauce graine + gombo",
     "Agbéli + sauce graine + gombo",
     "Salade",
